@@ -1,0 +1,17 @@
+{
+  "paths": {
+    "outputRoot": "./videos"
+  },
+  "repliz": {
+    "baseUrl": "https://your-repliz-host.example",
+    "accessKey": "YOUR_REPLIZ_ACCESS_KEY",
+    "secretKey": "YOUR_REPLIZ_SECRET_KEY"
+  },
+  "idCloudHost": {
+    "endpoint": "https://your-s3-compatible-endpoint.example",
+    "accessKey": "YOUR_STORAGE_ACCESS_KEY",
+    "secretKey": "YOUR_STORAGE_SECRET_KEY",
+    "bucket": "your-bucket-name",
+    "publicBaseUrl": "https://your-public-base-url.example"
+  }
+}

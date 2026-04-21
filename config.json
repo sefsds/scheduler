@@ -1,0 +1,17 @@
+{
+  "paths": {
+    "outputRoot": "D:/YTCLIPPER/output"
+  },
+  "repliz": {
+    "baseUrl": "https://api.repliz.com",
+    "accessKey": "6266096985",
+    "secretKey": "x1RmXg3Y0fODJHrsHDxO0VFLquQRl8lJ"
+  },
+  "idCloudHost": {
+    "endpoint": "https://is3.cloudhost.id",
+    "accessKey": "5W3Y8T3J614NTDCO1MX6",
+    "secretKey": "jEpQ8o6T0XvdiRIpUo8rKnAxpqktFpqhs2BvlDx8",
+    "bucket": "new-transit",
+    "publicBaseUrl": "https://is3.cloudhost.id"
+  }
+}

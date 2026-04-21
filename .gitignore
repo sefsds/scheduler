@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.venv/
+config.json
+upload_cache.json
+failed.json
